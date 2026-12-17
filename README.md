@@ -11,6 +11,12 @@ diapositivas 107–125), aplicada a un archivo de audio:
 6. **Reproduce el audio filtrado** mientras se procesa.
 7. Escribe el resultado en un `.wav` de salida.
 
+![Programa en ejecución con melodia.wav y corte en 800 Hz](docs/captura.png)
+
+*`python main.py audio/melodia.wav --cutoff 800`. Arriba: espectro de la trama actual; en gris el
+original y en azul el filtrado, que cae unos 60 dB después del corte (línea roja). Abajo: la forma de
+onda de la trama; la salida (azul) es más suave porque se le quitaron los armónicos agudos.*
+
 ## Instalación
 
 ```
